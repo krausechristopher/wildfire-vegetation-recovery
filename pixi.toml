@@ -1,0 +1,35 @@
+[workspace]
+authors = ["krausechristopher <42378782+krausechristopher@users.noreply.github.com>"]
+channels = ["conda-forge"]
+name = "burn_recovery"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.11.*"
+earthengine-api = ">=1.7.36,<2"
+geemap = ">=0.37.1,<0.38"
+geopandas = ">=1.1.4,<2"
+rasterio = ">=1.4.4,<2"
+rioxarray = ">=0.19.0,<0.20"
+xarray = ">=2026.7.0,<2027"
+shapely = ">=2.1.2,<3"
+pyproj = ">=3.7.2,<4"
+pandas = ">=3.0.3,<4"
+numpy = ">=2.4.6,<3"
+scipy = ">=1.17.1,<2"
+scikit-learn = ">=1.9.0,<2"
+shap = ">=0.51.0,<0.52"
+matplotlib = ">=3.11.1,<4"
+seaborn = ">=0.13.2,<0.14"
+jupyterlab = ">=4.6.2,<5"
+tqdm = ">=4.69.0,<5"
+xlrd = ">=2.0.2,<3"
+pyarrow = ">=25.0.0,<26"
+cycler = ">=0.12.1,<0.13"
+tectonic = ">=0.17.0,<0.18"
+
+[pypi-dependencies]
+burnrec = { path = ".", editable = true }

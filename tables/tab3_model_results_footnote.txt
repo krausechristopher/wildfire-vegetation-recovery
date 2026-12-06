@@ -1,0 +1,1 @@
+Full-model LOFO R2 = 0.250; LOYO R2 = 0.198.

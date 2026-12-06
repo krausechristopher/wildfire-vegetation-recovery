@@ -1,0 +1,8 @@
+# data and environments (never commit)
+data/
+.pixi/
+
+# caches and build output
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/

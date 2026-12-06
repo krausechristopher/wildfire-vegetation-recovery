@@ -1,0 +1,7 @@
+Block added,n pred.,Cumulative $R^2$,$\Delta R^2$,Permutation imp.
+severity,1,-0.013,-0.013,0.107
+ecosystem,2,0.070,0.082,0.030
+climate,5,0.215,0.146,0.000
+topography,9,0.220,0.005,0.008
+landscape,11,0.249,0.029,-0.002
+functional,14,0.250,0.001,0.001

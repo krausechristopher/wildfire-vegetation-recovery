@@ -1,0 +1,13 @@
+Predictor,Block,Source,Resolution,Units
+Burn severity (dNBR),Severity,Landsat C2 (L8/L9),30 m,index x1000
+Pre-fire NDVI,Ecosystem state,Landsat C2 (L8/L9),30 m,unitless
+PDSI recovery,Climate,TerraClimate,approx. 4 km,index
+PDSI establishment,Climate,TerraClimate,approx. 4 km,index
+Aridity (P/PET),Climate,TerraClimate,approx. 4 km,ratio
+Elevation,Topography,Copernicus GLO-30 DEM,30 m,m
+Slope,Topography,Copernicus GLO-30 DEM,30 m,degrees
+Northness / Eastness,Topography,Copernicus GLO-30 DEM,30 m,cos/sin aspect
+Distance to fire edge,Landscape,ICNF perimeters,vector,m
+Fire size (log),Landscape,ICNF perimeters,vector,log ha
+Regeneration strategy,Functional,COS2015 + BROT 2.0,polygon,seeder/resprouter
+Stand origin,Functional,COS2015,polygon,categorical
